@@ -1,0 +1,30 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(120deg,#f8fafc 0%,#e8eaf6 60%,#ede9fe 100%);
+    min-height: 100%;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .glass-card {
+    @apply rounded-2xl shadow-glass bg-glass backdrop-blur-lg;
+  }
+  .category-gradient {
+    background: linear-gradient(120deg,#ede9fe 0%,#d6bcfa 100%);
+  }
+  .btn-gradient {
+    background: linear-gradient(90deg,#8B5CF6 0%,#6366f1 100%);
+    color: white;
+  }
+  .fade-in {
+    @apply animate-fade-in;
+  }
+}
